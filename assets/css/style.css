@@ -1,0 +1,108 @@
+:root {
+
+    --vermelho: #e41b15;
+
+    --vermelho70: rgb(228, 27, 21, 0.70);
+
+    --branco: #FFFFFF;
+
+    --branco50: rgb(255, 255, 255, 0.50);
+
+}
+
+
+
+body {
+
+    font-family: 'Open Sans', sans-serif;
+
+}
+
+
+
+header {
+
+    background-color: var(--vermelho);
+
+}
+
+
+
+footer {
+
+    background-color: var(--vermelho);
+    color: var(--branco);
+}
+
+
+main {
+
+    margin-bottom: 120px;
+
+}
+
+nav .form-control,
+
+nav .form-control:focus {
+
+    background-color: var(--vermelho);
+
+    color: var(--branco);
+
+    border: 1px solid var(--branco);
+
+}
+
+
+
+.btn,
+
+.btn:active,
+
+.btn:focus,
+
+.btn:focus:active {
+
+    background-color: var(--vermelho);
+
+    color: var(--branco);
+
+    border: 1px solid var(--branco);
+
+}
+
+
+.btn:hover {
+
+    background-color: var(--branco);
+
+    color: var(--vermelho);
+
+    border: 1px solid var(--branco);
+
+}
+a .bi{color: var(--branco);}
+
+a .bi:hover{color: var(--branco50);}
+.carousel-caption{background-color: var(--vermelho70);
+color: var(--branco);
+border-radius: 100px;
+text-shadow: 
+-1px -1px 0 #000,
+1px -1px 0 #000,
+-1px 1px 0 #000,
+1px 1px 0 #000;
+}
+.card-title{ min-height:  72px;}
+.card-img-top{ max height: 214.5px;
+min-width: 10px;}
+
+.badge {
+
+    background-color: var(--vermelho);
+
+    color: var(--branco);
+
+    border: 1px solid var(--branco);
+
+}
